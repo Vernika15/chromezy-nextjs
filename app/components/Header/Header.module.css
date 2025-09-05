@@ -1,0 +1,221 @@
+.root {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  width: 100%;
+  background: var(--hdr-bg);
+  border-bottom: 1px solid var(--hdr-border);
+}
+
+/* Main row = flex with 3 views (3 / 5 / 2) */
+.inner {
+  height: var(--hdr-h);
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* space between the 3 views */
+  gap: 16px;
+  /* full-width with controlled left/right padding + iOS safe areas */
+  padding-inline: max(var(--hdr-pad-x), env(safe-area-inset-left))
+    max(var(--hdr-pad-x), env(safe-area-inset-right));
+  padding-block: var(--hdr-pad-y);
+  box-sizing: border-box;
+}
+
+/* ====== Views ====== */
+.left {
+  flex: 3 1 0%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.center {
+  flex: 5 1 0%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  position: relative;
+}
+.right {
+  flex: 2 1 0%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 35px;
+}
+
+/* ====== Brand (logo + text) ====== */
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--hdr-text);
+  text-decoration: none;
+}
+.logoWrap {
+  position: relative;
+  width: 28px;
+  height: 28px;
+  flex: 0 0 28px;
+}
+.logoImg {
+  object-fit: contain;
+  display: block;
+}
+.brandText {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: var(--logo-size);
+  letter-spacing: -0.02em;
+  line-height: 1;
+  color: var(--hdr-text);
+}
+
+/* ====== Search ====== */
+.search {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px; /* space between icon and text */
+  background: transparent;
+  border: none;
+  padding: 0;
+  color: var(--hdr-muted-2);
+}
+
+.searchInput {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #9e9fa2;
+  font-size: 14px;
+  padding: 0;
+  width: 200px;
+  caret-color: var(--hdr-text);
+}
+.searchInput::placeholder {
+  color: var(--hdr-muted-2);
+}
+
+.searchIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  color: #ffffff;
+  flex: 0 0 16px;
+}
+
+/* ========= CENTER VIEW (tabs) ========= */
+
+/* a wrapper that carries the bottom line just for the tabs area */
+.tabs {
+  position: relative;
+  padding-bottom: 5px; /* space for the underline & bar; tune to Figma */
+}
+.tabs::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  background: var(--tab-bar-line); /* the “view” bottom line */
+  z-index: 0; /* keep this behind the active underline */
+}
+
+/* the tabs themselves */
+.nav {
+  display: inline-flex;
+  align-items: center;
+  gap: 20px;
+  line-height: 18px;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: normal;
+}
+.nav a {
+  color: inherit;
+  text-decoration: none;
+  padding: 10px 6px;
+  position: relative; /* for the active underline */
+  z-index: 1; /* ensure link is above the bar */
+}
+
+/* Active tab — gradient underline */
+.active {
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: normal;
+}
+.active::after {
+  content: "";
+  position: absolute;
+  left: 6px;
+  right: 6px;
+  bottom: -7px; /* sits on top of the .tabs bottom line */
+  height: 3px;
+  background: linear-gradient(
+    90deg,
+    var(--tab-grad-start),
+    var(--tab-grad-end)
+  );
+  z-index: 2;
+}
+
+/* ====== Right actions ====== */
+.right a {
+  color: var(--hdr-muted);
+  text-decoration: none;
+  font-size: var(--nav-size);
+  font-weight: 600;
+}
+.right a:hover {
+  color: var(--hdr-text);
+}
+/* ---- About Us overrides (place BELOW the block above) ---- */
+.right .aboutLink {
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 400;
+}
+.right .aboutLink:hover {
+  color: #fff; /* keep white on hover (or pick another) */
+}
+
+.right .cta {
+  display: inline-flex;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 20px;
+  border-radius: 999px;
+  color: #ffffff;
+  font-size: 14px;
+  text-decoration: none;
+  font-weight: normal;
+  background: #527ff7;
+}
+.right .cta:hover {
+  transform: translateY(-1px);
+}
+
+/* ====== Responsive tweaks (optional) ====== */
+@media (max-width: 1100px) {
+  .nav {
+    gap: 14px;
+  }
+  .search input {
+    width: 140px;
+  }
+}
+@media (max-width: 900px) {
+  .search {
+    display: none;
+  } /* hide search on smaller screens */
+}
+@media (max-width: 720px) {
+  .nav {
+    display: none;
+  } /* hide tabs on mobile; add burger later if needed */
+}

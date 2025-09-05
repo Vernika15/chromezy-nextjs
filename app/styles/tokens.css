@@ -1,0 +1,96 @@
+:root {
+  /* === Header palette (sampled from your image) === */
+  --hdr-bg: #0e111c; /* header bar background */
+  --hdr-text: #f1f2f4; /* bright text (logo / active) */
+  --hdr-muted: #9c9ea2; /* muted nav text */
+  --hdr-muted-2: #5a5c63; /* secondary muted */
+  --hdr-accent: #4380fe; /* active underline / focus */
+  --hdr-cyan: #12d9fd; /* small cyan accent used in hero */
+
+  /* Button gradient (close to your “Contact Us”) */
+  --btn-grad-start: #3b82f6;
+  --btn-grad-end: #6a5cff;
+
+  /* Thin border under header (very subtle) */
+  --hdr-border: rgba(255, 255, 255, 0.06);
+
+  --hdr-pad-left: 0px;
+
+  --hdr-pad-x: 24px; /* left/right padding inside the header */
+  --hdr-pad-y: 0px; /* vertical padding if needed (usually 0 when using fixed height) */
+
+  /* Typography (replace with Figma) */
+  --font-display: "Inter", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  --nav-size: 14px; /* replace with figma value */
+  --logo-size: 18px; /* replace with figma value */
+
+  /* Layout */
+  --container-max: 1200px;
+  --pad-x: 24px;
+  --hdr-h: 64px; /* header height */
+  --radius-pill: 999px;
+
+  /* Tab typography (replace with your Figma values) */
+  --tab-font: var(--font-display);
+  --tab-size: 14px; /* e.g., 14px or 16px */
+  --tab-weight: 700; /* e.g., 600/700 */
+  --tab-tracking: 0em; /* letter-spacing; e.g., 0.02em */
+
+  /* tab colors */
+  --tab-color: #0e59ed; /* inactive text color */
+  --tab-active-color: #f1f2f4; /* active text color (if NOT gradient text) */
+
+  /* Tab bar & underline */
+  --tab-bar-line: rgba(
+    255,
+    255,
+    255,
+    0.1
+  ); /* subtle line under the tabs view */
+  --tab-uline-h: 3px; /* active underline thickness */
+  --tab-uline-radius: 999px; /* pill-like underline ends */
+  --tab-uline-offset: -10px; /* distance below label */
+
+  /* Gradient for active selection (match your prototype) */
+  --tab-grad-start: #5281f7; /* replace with Figma start */
+  --tab-grad-end: #66d9fb; /* replace with Figma end */
+
+  /* === Home / Hero === */
+  --hero-bg-overlay: linear-gradient(
+    180deg,
+    rgba(6, 8, 12, 0.15),
+    rgba(6, 8, 12, 0.65)
+  );
+  --hero-kicker-color: #9ea1a6; /* replace with Figma */
+  --hero-text: #ffffff; /* main heading color */
+  --hero-muted: #9c9ea2; /* subhead color */
+
+  /* gradient used on the emphasized words (CONCEPT / REALITY) */
+  --hero-grad-start: var(--tab-grad-start, #6a5cff);
+  --hero-grad-end: var(--tab-grad-end, #3b82f6);
+
+  /* typography from Figma (fill exact values) */
+  --hero-kicker-size: 12px;
+  --hero-kicker-weight: 700;
+  --hero-kicker-tracking: 0.14em;
+
+  --hero-h1-size: clamp(36px, 6vw, 88px);
+  --hero-h1-weight: 800;
+  --hero-h1-leading: 0.95;
+  --hero-h1-tracking: -0.02em;
+
+  --hero-sub-size: clamp(14px, 1.6vw, 18px);
+  --hero-sub-weight: 400;
+  --hero-sub-leading: 1.4;
+
+  /* layout */
+  --hero-min-h: 120vh; /* section height; adjust if your comp is shorter */
+  --hero-pad-x: 24px; /* side padding inside hero content */
+}
+
+@media (min-width: 1280px) {
+  :root {
+    --hdr-pad-x: 80px;
+  } /* example: a bit more room on large screens */
+}
