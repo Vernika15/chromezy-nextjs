@@ -1,0 +1,16 @@
+<svg width="1045" height="999" viewBox="0 0 1045 999" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_f_2014_6745)">
+<circle cx="522.5" cy="476.5" r="222.5" fill="url(#paint0_radial_2014_6745)"/>
+</g>
+<defs>
+<filter id="filter0_f_2014_6745" x="0" y="-45.9999" width="1045" height="1045" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="150" result="effect1_foregroundBlur_2014_6745"/>
+</filter>
+<radialGradient id="paint0_radial_2014_6745" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(522.5 476.5) rotate(90) scale(185.848)">
+<stop stop-color="#095DFF"/>
+<stop offset="1" stop-color="#BF09FF" stop-opacity="0"/>
+</radialGradient>
+</defs>
+</svg>

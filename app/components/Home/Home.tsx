@@ -7,7 +7,18 @@ export default function Home() {
     <section className={styles.root}>
       <div className={styles.bg}>
         <Image
-          src="/images/bg2.svg"
+          src="/images/p1-bg.svg"
+          alt=""
+          fill
+          priority
+          sizes="100vw"
+          style={{ objectFit: "cover" }}
+        />
+      </div>
+
+      <div className={styles.bg1}>
+        <Image
+          src="/images/p1-texture-bg.svg"
           alt=""
           fill
           priority
@@ -43,7 +54,7 @@ export default function Home() {
       {/* 4) image 3 — right orb */}
       <div className={styles.rightArt} aria-hidden="true">
         <Image
-          src="/images/sphere.svg"
+          src="/images/p1-sphere.svg"
           alt=""
           fill
           sizes="(min-width:1024px) 24vw, 40vw"
@@ -170,6 +181,7 @@ export default function Home() {
             </li>
           </ul>
         </div>
+        <div className={styles.clientsDivider} />
       </div>
     </section>
   );

@@ -19,11 +19,10 @@
   --hdr-pad-x: 24px; /* left/right padding inside the header */
   --hdr-pad-y: 0px; /* vertical padding if needed (usually 0 when using fixed height) */
 
-  /* Typography (replace with Figma) */
   --font-display: "Inter", system-ui, sans-serif;
   --font-body: "Inter", system-ui, sans-serif;
-  --nav-size: 14px; /* replace with figma value */
-  --logo-size: 18px; /* replace with figma value */
+  --nav-size: 14px;
+  --logo-size: 18px;
 
   /* Layout */
   --container-max: 1200px;
@@ -31,7 +30,6 @@
   --hdr-h: 64px; /* header height */
   --radius-pill: 999px;
 
-  /* Tab typography (replace with your Figma values) */
   --tab-font: var(--font-display);
   --tab-size: 14px; /* e.g., 14px or 16px */
   --tab-weight: 700; /* e.g., 600/700 */
@@ -53,8 +51,8 @@
   --tab-uline-offset: -10px; /* distance below label */
 
   /* Gradient for active selection (match your prototype) */
-  --tab-grad-start: #5281f7; /* replace with Figma start */
-  --tab-grad-end: #66d9fb; /* replace with Figma end */
+  --tab-grad-start: #5281f7;
+  --tab-grad-end: #66d9fb;
 
   /* === Home / Hero === */
   --hero-bg-overlay: linear-gradient(
@@ -62,7 +60,7 @@
     rgba(6, 8, 12, 0.15),
     rgba(6, 8, 12, 0.65)
   );
-  --hero-kicker-color: #9ea1a6; /* replace with Figma */
+  --hero-kicker-color: #9ea1a6;
   --hero-text: #ffffff; /* main heading color */
   --hero-muted: #9c9ea2; /* subhead color */
 
@@ -70,7 +68,6 @@
   --hero-grad-start: var(--tab-grad-start, #6a5cff);
   --hero-grad-end: var(--tab-grad-end, #3b82f6);
 
-  /* typography from Figma (fill exact values) */
   --hero-kicker-size: 12px;
   --hero-kicker-weight: 700;
   --hero-kicker-tracking: 0.14em;

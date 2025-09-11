@@ -12,9 +12,16 @@
   z-index: 0;
 }
 
+.bg1 {
+  position: absolute;
+  inset: 0; /* top:0 right:0 bottom:0 left:0 */
+  z-index: 0;
+  opacity: 0.4;
+}
+
 .centerArt {
   position: absolute;
-  top: 50%;
+  top: 40%;
   left: 50%;
   transform: translate(-50%, -50%);
   width: 879px;
@@ -51,7 +58,7 @@
 
 .rightArt {
   position: absolute;
-  top: 0px;
+  top: 20px;
   right: 0;
   width: clamp(160px, 24vw, 320px);
   aspect-ratio: 1 / 1;
@@ -107,17 +114,6 @@
   font-size: 16px;
 }
 
-/* .sub {
-  margin-top: 30px;
-  margin-left: 400px;
-  margin-right: 400px;
-  padding: 50px 380px;
-  padding: 20px;
-  color: #ffffff;
-  font-size: 16px;
-  background-color: #bdf4d0;
-} */
-
 /* =============== METRICS STRIP =============== */
 .metrics {
   position: relative;
@@ -155,16 +151,6 @@
   color: #ffffff;
 }
 
-/* subtle dotted divider below the panel (optional, matches the comp) */
-.metricsDivider {
-  position: relative;
-  z-index: 4;
-  width: min(1100px, calc(100% - 64px));
-  margin: 28px auto 0;
-  border-top: 1px dashed rgba(255, 255, 255, 0.12);
-  opacity: 0.6;
-}
-
 /* responsive: 2x2 on tablets, stacked on small phones */
 @media (max-width: 900px) {
   .metricsPanel {
@@ -198,10 +184,9 @@
 
 /* the thin dotted line above the logos */
 .clientsDivider {
-  width: min(1100px, calc(100% - 64px));
+  width: min(1200px, calc(100% - 64px));
   margin: 0 auto;
   border-top: 1px dashed rgba(255, 255, 255, 0.12);
-  opacity: 0.6;
 }
 
 /* logos row */
@@ -209,7 +194,8 @@
   display: flex;
   justify-content: center;
   place-items: center;
-  padding-top: 20px;
+  padding-top: 50px;
+  padding-bottom: 50px;
 }
 
 .clientsRow {

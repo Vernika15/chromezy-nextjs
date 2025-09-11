@@ -111,7 +111,7 @@
 /* a wrapper that carries the bottom line just for the tabs area */
 .tabs {
   position: relative;
-  padding-bottom: 5px; /* space for the underline & bar; tune to Figma */
+  padding-bottom: 5px;
 }
 .tabs::after {
   content: "";
